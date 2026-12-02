@@ -10,4 +10,4 @@ Open `index.html` in a browser, or deploy the folder to Netlify (drag & drop).
 - `assets/img/taimoor-transparent.png` – cutout (no background) to reuse on any color
 - `assets/img/industrial-skyline.svg` – plant silhouette with flare flames
 - `assets/logos/*.svg` – **placeholder badges**: replace with official logos (same filename)
-- `assets/cv/Taimoor_Hassan_CV.docx` – CV download
+- `assets/cv/Taimoor_Hassan_CV.pdf` – CV download
