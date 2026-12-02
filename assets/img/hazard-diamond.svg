@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<g transform="rotate(45 100 100)" stroke="#fff" stroke-width="3">
+<rect x="30" y="30" width="70" height="70" fill="#2563eb"/><rect x="100" y="30" width="70" height="70" fill="#dc2626"/>
+<rect x="30" y="100" width="70" height="70" fill="#facc15"/><rect x="100" y="100" width="70" height="70" fill="#f8fafc"/></g>
+<g font-family="Arial,sans-serif" font-weight="800" font-size="30" text-anchor="middle" fill="#fff">
+<text x="62" y="108">1</text><text x="100" y="70">3</text><text x="138" y="108">2</text></g></svg>
